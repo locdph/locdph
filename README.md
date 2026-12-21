@@ -38,6 +38,8 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 ### Recent releases
 <!-- releases starts -->
+[vite-plugin-vue-layouts-next v3.3.3](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.3.3) - 2026-12-20
+
 [vite-plugin-vue-layouts-next v3.3.2](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.3.2) - 2026-12-08
 
 [vite-plugin-vue-layouts-next v3.3.1](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.3.1) - 2026-10-20
@@ -45,8 +47,6 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 [vite-plugin-vue-layouts-next v3.3.0](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.3.0) - 2026-10-09
 
 [vite-plugin-vue-layouts-next v3.2.0](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.2.0) - 2026-10-01
-
-[vite-plugin-vue-layouts-next v3.1.0](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.1.0) - 2026-09-21
 <!-- releases ends -->
 </td><td valign="top" width="50%">
 
