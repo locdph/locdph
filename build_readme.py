@@ -4,7 +4,7 @@ import pathlib
 import re
 import subprocess
 
-USER = "loicduong"
+USER = "locdph"
 PLUGIN = "vite-plugin-vue-layouts-next"
 README = pathlib.Path(__file__).parent / "README.md"
 BRACKETS = {ord("["): "\\[", ord("]"): "\\]"}
