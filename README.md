@@ -27,11 +27,11 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 ## Featured
 
-- **[vite-plugin-vue-layouts-next](https://github.com/loicduong/vite-plugin-vue-layouts-next):** Vue layout plugin for Vite 8, Vue 3 and Vue Router 5.
+- **[vite-plugin-vue-layouts-next](https://github.com/locdph/vite-plugin-vue-layouts-next):** Vue layout plugin for Vite 8, Vue 3 and Vue Router 5.
 
 ## Open source
 
-![Stars](https://img.shields.io/github/stars/loicduong/vite-plugin-vue-layouts-next?style=flat-square)
+![Stars](https://img.shields.io/github/stars/locdph/vite-plugin-vue-layouts-next?style=flat-square)
 ![npm downloads](https://img.shields.io/npm/dm/vite-plugin-vue-layouts-next?style=flat-square)
 
 <table><tr><td valign="top" width="50%">
