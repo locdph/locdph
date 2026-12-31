@@ -52,6 +52,8 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 ### Recent merged PRs
 <!-- prs starts -->
+[Update Loc Duong's name, link and title](https://github.com/emmabostian/developer-portfolios/pull/4666) in emmabostian/developer-portfolios - 2026-12-30
+
 [feat(docs): add English llms output](https://github.com/walkinglabs/learn-harness-engineering/pull/36) in walkinglabs/learn-harness-engineering - 2026-11-21
 
 [fix(combobox): keep input group inside the popup](https://github.com/unovue/shadcn-vue/pull/1993) in unovue/shadcn-vue - 2026-11-03
@@ -59,8 +61,6 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 [chore: enforce LF line endings via .gitattributes](https://github.com/unovue/shadcn-vue/pull/1992) in unovue/shadcn-vue - 2026-11-03
 
 [chore(templates): bump vite template to vite 8](https://github.com/unovue/shadcn-vue/pull/1990) in unovue/shadcn-vue - 2026-11-03
-
-[docs(skills): sync shadcn-vue skill with current CLI and registry](https://github.com/unovue/shadcn-vue/pull/1964) in unovue/shadcn-vue - 2026-10-28
 <!-- prs ends -->
 </td></tr></table>
 
